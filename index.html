@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vida deportiva</title>
+  <link rel="stylesheet" href="estilos.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <h1 class="logo">Deportes</h1>
+      <nav class="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#contenido">Contenido</a>
+        <a href="#info">Información</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="container">
+        <h2>Vida deportiva</h2>
+        <p>Actividad física, disciplina y trabajo en equipo en distintas disciplinas.</p>
+        <a href="#contenido" class="btn">Ver contenido</a>
+      </div>
+    </section>
+
+    <section class="container cards-section" id="contenido">
+      <article class="card">
+        <h3>Fútbol</h3>
+        <p>Uno de los deportes más populares a nivel mundial.</p>
+      </article>
+
+      <article class="card">
+        <h3>Baloncesto</h3>
+        <p>Velocidad, precisión y estrategia dentro de la cancha.</p>
+      </article>
+
+      <article class="card">
+        <h3>Salud</h3>
+        <p>El deporte fortalece el cuerpo y mejora la resistencia.</p>
+      </article>
+    </section>
+
+    <section class="container info-section" id="info">
+      <h2>Más información</h2>
+      <p>Practicar deportes ayuda a desarrollar hábitos saludables, coordinación y constancia.</p>
+    </section>
+  </main>
+  <section class="contenedor seccion-formulario">
+  <h2>Formulario de contacto</h2>
+
+  <form>
+    <table class="tabla-formulario">
+      <tr>
+        <td><label for="nombre">Nombre:</label></td>
+        <td><input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre"></td>
+      </tr>
+
+      <tr>
+        <td><label for="correo">Correo:</label></td>
+        <td><input type="email" id="correo" name="correo" placeholder="Escribe tu correo"></td>
+      </tr>
+
+      <tr>
+        <td><label for="tema">Tema:</label></td>
+        <td><input type="text" id="tema" name="tema" placeholder="Tema del mensaje"></td>
+      </tr>
+
+      <tr>
+        <td><label for="mensaje">Mensaje:</label></td>
+        <td><textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje"></textarea></td>
+      </tr>
+
+      <tr>
+        <td colspan="2" class="boton-centro">
+          <button type="submit" class="boton-formulario">Enviar</button>
+        </td>
+      </tr>
+    </table>
+  </form>
+</section>
+
+  <footer class="footer" id="contacto">
+    <div class="container">
+      <p>&copy; 2026 Deportes. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+</body>
+</html>
